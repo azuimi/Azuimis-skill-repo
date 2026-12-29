@@ -1,0 +1,4 @@
+interface:
+  display_name: "今晚这杯"
+  short_description: "核对同日故事与酒款，制作水彩短文，按计划提前存入微信公众号草稿箱"
+  default_prompt: "用 $tonights-glass 先查看未来一周的备稿情况，为空缺日期各拟一个故事和酒款搭配。"
